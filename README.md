@@ -44,13 +44,6 @@ The project combines a modern interface, movie discovery powered by TMDB and a b
 - [ ] Continue watching and viewing history
 - [ ] Improved offline catalog access
 - [ ] Performance improvements and additional device testing
-- [ ] Optional premium subscription plans
-
-### Free and Premium
-
-MovieStarr is intended to remain free to use. Essential catalog, search and media library features will be accessible without a paid subscription.
-
-In the future, optional paid subscriptions are planned to provide higher download quotas, such as increased numbers of permitted downloads and larger data allowances. Exact limits, pricing and availability will be announced before launch.
 
 ### Installation and updates
 
@@ -95,19 +88,11 @@ MovieStarr — независимое приложение для Android, со�
 
 - [ ] Расширенные фильтры и рекомендации
 - [ ] Личные аккаунты и синхронизация данных
-- [ ] Загрузка видео из разрешённых источников
 - [ ] Менеджер загрузок с паузой и возобновлением
 - [ ] Выбор качества видео и управление памятью
 - [ ] История просмотров и продолжение с последнего момента
 - [ ] Улучшение работы каталога без интернета
 - [ ] Оптимизация и поддержка большего количества устройств
-- [ ] Дополнительные платные подписки
-
-### Бесплатные и платные возможности
-
-MovieStarr планируется оставить бесплатным приложением. Основные функции каталога, поиска и медиатеки будут доступны без обязательной подписки.
-
-В будущем появятся дополнительные платные тарифы для увеличения лимита разрешённых загрузок, количества скачиваемых видео и общего объёма скачиваемых данных. Стоимость и точные ограничения будут объявлены перед запуском подписок.
 
 ### Установка и обновления
 
