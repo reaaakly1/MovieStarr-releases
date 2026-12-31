@@ -6,29 +6,41 @@
 
 ## Русский
 
-В MovieStarr можно найти фильм по оригинальному названию, посмотреть актёрский состав, выбрать серию и сохранить понравившееся в избранном. Для поездки без интернета добавьте своё видео или заранее загрузите разрешённый файл через торрент.
+В MovieStarr можно найти фильм или сериал в каталоге TMDB, прочитать описание, посмотреть актёрский состав и сохранить понравившееся в избранном. Для просмотра без интернета импортируйте своё видео или заранее загрузите файл, которым вправе делиться.
+
+### Что нового в [0.12.2](https://github.com/reaaakly1/MovieStarr-releases/releases/tag/v0.12.2)
+
+**Сериалы в одной карточке.** Отметьте нужные серии из нескольких сезонов или выберите весь сезон. Эпизоды загружаются по очереди. Готовые можно смотреть сразу. При следующем импорте уже сохранённые номера пропускаются.
+
+**Выбор файлов.** MovieStarr распознаёт 25 расширений видеофайлов, включая AVI, MKV, MP4 и WebM. В больших раздачах можно искать по имени файла, номеру серии или качеству в названии. Есть фильтры по формату и сортировка по имени или размеру. Воспроизведение зависит от кодеков устройства.
+
+**Главная и поиск.** В баннере сменяются пять трендовых фильмов. Под ним шесть подборок до 50 уникальных позиций в каждой. Для рейтинга лучших фильмов нужно не менее 2 000 голосов, для рейтинга сериалов — 500. В новинках собраны фильмы за последние 14 дней. Аниме можно найти через поиск.
 
 ### Где что найти
 
 | Раздел | Возможности |
 | --- | --- |
-| Главная | Тренды, популярные фильмы и сериалы, новинки проката |
-| Поиск | Русские и оригинальные названия, фильтры по типу, жанру и году, подборки «Бесплатно» и «Озвучка RU» |
+| Главная | Тренды, популярные фильмы и сериалы, новинки кино, лучшие фильмы и сериалы всех времён. Нажмите «Все» в конце ряда или потяните за стрелку и отпустите |
+| Поиск | Введите русское или оригинальное название. Совмещайте тип, жанр и год |
 | Медиатека | Избранное, загрузки через торренты и импортированные видео |
 | Профиль | Язык, качество, память, мобильный трафик и обновления |
 
-В карточке фильма нажмите **«Найти бесплатный просмотр»**, если кнопка доступна. **«Где смотреть»** открывает страницу TMDB со сведениями о площадках. Наличие фильма в каталоге не гарантирует, что доступен полный просмотр. Аудиодорожки, реклама и доступность в вашей стране зависят от источника.
+**«Найти бесплатный просмотр»** открывает браузер с запросом из названия, года и слова «торрент». Если год неизвестен, приложение его пропускает. Вы сами выбираете источник и файл. **«Где смотреть»** открывает страницу TMDB со сведениями о площадках. Доступность видео и озвучки зависит от источника и региона.
 
-### Как смотреть без интернета
+### Как загрузить сериал
 
-В **Медиатека → Загрузки** есть две вкладки.
+1. Откройте **Медиатека → Загрузки → Торренты → Добавить торрент**. Можно также передать локальный файл `.torrent` из файлового менеджера через «Открыть с помощью» или «Поделиться».
+2. Проверьте название сериала. Если открылся список фильмов, нажмите **«Сериал»**. Номера считываются из имён файлов и папок, например `S01E03`, `1x03` или `Сезон 1/Серия 03.mkv`. В разделе «Без номера» нажмите «Назначить серию». Для исправления номера выберите «Изменить».
+3. Для названий и описаний эпизодов выберите сериал через **TMDB**. Если сериал уже есть в медиатеке, выберите его карточку по названию при импорте следующего сезона. Можно оставить локальное название.
+4. Отметьте серии или **«Весь сезон»**, нажмите «Выбрано», проверьте объём и нажмите «Скачать». В карточке сериала видны сезоны и прогресс каждого эпизода. После перезапуска нажмите «Продолжить» для возобновления очереди.
 
-- **Торренты.** Нажмите «Добавить торрент», откройте локальный файл `.torrent`, выберите видео внутри раздачи и нажмите «Скачать». Можно следить за скоростью, числом пиров и оставшимся временем, приостановить, продолжить или отменить загрузку.
-- **Импорт видео.** Нажмите «Выбрать видео» и укажите файл на устройстве. MovieStarr сохранит отдельную копию. Если удалить её в приложении, исходный файл останется на телефоне.
+### Фильмы и локальные видео
 
-Когда рядом с видео появится отметка «Офлайн», нажмите на него для воспроизведения. Встроенные плееры YouTube и RUTUBE требуют интернет. Скачивание из них не предусмотрено.
+В **«Торрентах»** выберите видео и нажмите «Скачать». Видны скорость, количество пиров и оставшееся время. Загрузку можно приостановить, продолжить или отменить.
 
-**При использовании BitTorrent** другие участники видят ваш IP-адрес и могут получать от вас части файла. Выбирайте только материалы, которыми вправе делиться. Поиск торрентов в приложении отсутствует. Передача через мобильные и лимитные сети по умолчанию выключена.
+В **Медиатека → Загрузки → Импорт видео** выберите файл на устройстве. MovieStarr сохранит отдельную копию. Если удалить её в приложении, исходный файл останется на телефоне. Встроенные плееры YouTube и RUTUBE требуют интернета и не предлагают скачивание через MovieStarr.
+
+**BitTorrent.** Другие участники видят ваш IP-адрес и могут получать от вас части файла. Выбирайте только материалы, которыми вправе делиться. Передача через мобильные и лимитные сети по умолчанию выключена.
 
 ### Языки и настройки
 
@@ -48,11 +60,21 @@
 
 MovieStarr is an Android 8.0+ movie and TV guide with a personal offline video library. No MovieStarr account is required.
 
-- **Home** shows trending titles, popular movies and TV shows, and movies now in theaters.
-- **Search** supports Russian and original titles, filters for type, genre and year, and the Free and Russian audio collections. Open a title to see its cast, synopsis, seasons and episodes. Playback and audio options depend on the provider and region.
-- **Library → Downloads → Torrents** lets you open a local `.torrent` file, select a video and track its progress. You can pause, resume or cancel the transfer. Only share content you have permission to distribute. Peers can see your IP address and receive pieces from your device. Mobile and metered transfers are off by default.
-- **Library → Downloads → Import video** saves a copy of a video from your device. Tap the saved video to play it offline. Embedded YouTube and RUTUBE players require a connection and do not offer downloads through MovieStarr.
-- **Profile** lets you set a storage limit, choose Auto, 720p or 1080p when available, and check for updates. The interface supports Russian, English, German, Spanish, Simplified Chinese, Hindi and Arabic. Catalog metadata defaults to English for the five additional languages.
+### New in [0.12.2](https://github.com/reaaakly1/MovieStarr-releases/releases/tag/v0.12.2)
+
+- **Series downloads.** Select episodes across seasons or use **Whole season**. Each show has one library card with per-episode progress. Episodes download in sequence. Play completed episodes while the queue continues. Resume after a restart or add another season without downloading completed episodes again.
+- **Import.** Open or share a local `.torrent` from Android, or use **Library → Downloads → Torrents → Add torrent**. MovieStarr recognizes 25 video extensions, including AVI, MKV, MP4 and WebM. Search large lists by filename, filter by format and sort by size or name. Playback depends on device codecs.
+- **Home and search.** Swipe through five trending films and explore six collections of up to 50 titles each. New releases cover the last 14 days. Search Russian or original titles and combine type, genre and year.
+
+### How to use MovieStarr
+
+1. Open a local torrent. Choose **Series** if needed. MovieStarr reads numbers such as `S01E03` or `1x03` from filenames and folders. Use **Unassigned → Assign episode** for missing numbers or **Change** to correct them.
+2. Choose an existing show to add another season. Link a show to **TMDB** for episode titles and descriptions, or keep a local title. Select episodes, tap **Selected**, review the size and tap **Download**.
+3. Open the show in **Library → Downloads** to see progress and play finished episodes. For a movie, select an individual file. For a video already on your device, use **Import video** to save an offline copy.
+
+**Find a free stream** opens a browser search with the title, year if known, and the Russian word `торрент`. You choose the source and file. Only share material you have permission to distribute. BitTorrent peers can see your IP address and receive pieces from your device. Mobile and metered transfers are off by default. Embedded YouTube and RUTUBE players require an internet connection.
+
+**Profile** lets you set a storage limit, choose Auto, 720p or 1080p when available, and check for updates. The interface supports Russian, English, German, Spanish, Simplified Chinese, Hindi and Arabic. Catalog metadata defaults to English for the five additional languages.
 
 Install the official APK over the previous MovieStarr version to keep your local library. MovieStarr Lab is a separate test app. You can enable automatic update downloads over Wi-Fi. Android asks you to confirm installation.
 
